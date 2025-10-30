@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Water Intake Tracker</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>Water Intake Tracker</h1>
+            <p>Stay hydrated! Track your daily water intake and reach your goals.</p>
+        </header>
+
+        <section class="goal-section">
+            <h2>Set Your Daily Goal</h2>
+            <div class="input-group">
+                <input type="number" id="goal-input" placeholder="Enter goal in ml (e.g., 2000)" min="1">
+                <button id="set-goal-btn">Set Goal</button>
+            </div>
+            <p id="current-goal">Current Goal: Not set</p>
+        </section>
+
+        <section class="intake-section">
+            <h2>Add Water Intake</h2>
+            <div class="input-group">
+                <input type="number" id="intake-input" placeholder="Amount in ml (e.g., 250)" min="1">
+                <button id="add-intake-btn">Add Intake</button>
+            </div>
+        </section>
+
+        <section class="progress-section">
+            <h2>Progress</h2>
+            <div class="progress-bar">
+                <div id="progress-fill"></div>
+            </div>
+            <p id="progress-text">0 / 0 ml</p>
+        </section>
+
+        <section class="chart-section">
+            <h2>Daily Intake History</h2>
+            <canvas id="intake-chart"></canvas>
+        </section>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
